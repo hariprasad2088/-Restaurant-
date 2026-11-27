@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice & Hearth — Contact</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Spice & Hearth home"><img class="brand-logo" src="assets/spice-hearth-mark.svg" alt=""><span>Spice &amp; Hearth</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a href="contact.html" class="active">Contact</a></div>
+      <div class="nav-actions"><button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Change theme"><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg></button></div>
+    </nav>
+  </header>
+
+  <main class="container page-stack contact-page">
+    <div class="section-heading"><div><p class="eyebrow">Reservations &amp; inquiries</p><h1>Join us at the table</h1></div></div>
+    <section class="contact-layout">
+      <form class="reservation-form" id="reservation-form" novalidate>
+        <div class="field"><label for="name">Guest name</label><input id="name" name="name" type="text" value="Maya Chen" autocomplete="name" required><small class="field-error"></small></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" value="maya@example.com" autocomplete="email" required><small class="field-error"></small></div>
+        <div class="field"><label for="party">Party size</label><select id="party" name="party" required><option value="">Choose party size</option><option value="2">2 guests</option><option value="4" selected>4 guests</option><option value="6">6 guests</option><option value="8">8 guests</option></select><small class="field-error"></small></div>
+        <div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date" value="2026-12-12" required><small class="field-error"></small></div>
+        <div class="form-message" id="form-message" role="alert" hidden></div>
+        <button class="button" type="submit">Request reservation <span aria-hidden="true">→</span></button>
+      </form>
+
+      <aside class="visit-card">
+        <div class="visit-photo"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Warm dining room at Spice and Hearth"></div>
+        <div class="visit-details"><p class="eyebrow">Find us</p><h2>Visit Spice &amp; Hearth</h2><dl><div><dt>Address</dt><dd>42 Ember Lane, Downtown</dd></div><div><dt>Hours</dt><dd>Tuesday–Thursday 5–10pm<br>Friday–Sunday 5–11pm</dd></div><div><dt>Phone</dt><dd><a href="tel:+15550147821">(555) 014-7821</a></dd></div></dl></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>We reply to reservation requests within one business day</p></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

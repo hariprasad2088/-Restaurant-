@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice &amp; Hearth — Payment</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Spice & Hearth home"><img class="brand-logo" src="assets/spice-hearth-mark.svg" alt=""><span>Spice &amp; Hearth</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Change theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <a class="cart-pill" href="menu.html" aria-label="Return to your cart"><span>Cart</span><strong class="cart-count">0</strong></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-stack">
+    <div class="section-heading">
+      <div><p class="eyebrow">Almost there</p><h1>Review your order</h1></div>
+      <a class="button button-secondary" href="menu.html">Back to menu</a>
+    </div>
+    <section class="checkout-layout">
+      <article class="checkout-card">
+        <h2>Order summary</h2>
+        <div class="payment-items" id="payment-items"></div>
+        <p class="payment-empty" id="payment-empty" hidden>Your cart is empty. Add dishes from the menu to continue.</p>
+        <form class="coupon-form" id="coupon-form">
+          <label for="coupon-code">Coupon code</label>
+          <div class="coupon-input-row">
+            <input id="coupon-code" name="coupon-code" type="text" placeholder="Enter coupon code" autocomplete="off">
+            <button class="button button-secondary" type="submit">Apply</button>
+          </div>
+          <p class="coupon-feedback" id="coupon-feedback" role="status" hidden></p>
+        </form>
+        <div class="payment-discount" id="payment-discount-row" hidden><span id="payment-discount-label">Coupon discount</span><strong id="payment-discount">−$0.00</strong></div>
+        <div class="payment-subtotal"><span>Subtotal</span><strong id="payment-subtotal">$0.00</strong></div>
+        <div class="payment-total"><span>Total</span><strong id="payment-total">$0.00</strong></div>
+      </article>
+      <aside class="checkout-card">
+        <h2>Payment</h2>
+        <div class="payment-method"><strong>Pay at the restaurant</strong><span>No payment details are collected on this demo page.</span></div>
+        <p class="payment-note">Confirm your order now and pay when you visit Spice &amp; Hearth.</p>
+        <button class="button" id="payment-button" type="button">Confirm order</button>
+        <p class="payment-message" id="payment-message" role="status" hidden></p>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container"><p>Thank you for dining with Spice &amp; Hearth</p></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

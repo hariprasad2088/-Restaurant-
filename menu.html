@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spice & Hearth — Menu</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Spice & Hearth home"><img class="brand-logo" src="assets/spice-hearth-mark.svg" alt=""><span>Spice &amp; Hearth</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html">Home</a><a href="menu.html" class="active">Menu</a><a href="about.html">About Us</a><a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Change theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path></svg>
+        </button>
+        <button class="cart-pill cart-view" type="button" aria-label="Cart with 0 items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 7H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span>Cart</span><strong class="cart-count">0</strong></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container page-stack menu-page">
+    <div class="section-heading menu-heading">
+      <div><p class="eyebrow">Dinner selections</p><h1>Tonight’s Menu</h1></div>
+      <button class="button button-secondary cart-view" type="button">View cart · <span class="cart-count">0</span></button>
+    </div>
+
+    <div class="category-tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab active" type="button" role="tab" aria-selected="true" data-category="All">All</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-category="Starters">Starters</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-category="Mains">Mains</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-category="Desserts">Desserts</button>
+    </div>
+
+    <div class="card-grid menu-grid" id="menu-grid">
+      <article class="dish-card menu-card" data-category="Starters">
+        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Smoked tomato soup">
+        <div class="dish-card-body"><div class="dish-meta"><span>Starter</span><span>Vegetarian</span></div><h3>Smoked Tomato Soup</h3><p>Charred tomato, basil oil, and sourdough crumb</p><div class="dish-action"><strong>$9</strong><button class="button add-cart" type="button" data-item="Smoked Tomato Soup" data-price="9">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Mains">
+        <img src="https://images.unsplash.com/photo-1532635224-cf024e66d122?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Hearth-roasted chicken">
+        <div class="dish-card-body"><div class="dish-meta"><span>Main</span><span>Gluten-free</span></div><h3>Hearth-Roasted Chicken</h3><p>Citrus, rosemary, and smoked pepper jus</p><div class="dish-action"><strong>$24</strong><button class="button add-cart" type="button" data-item="Hearth-Roasted Chicken" data-price="24">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Mains">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Fire-kissed lamb chops">
+        <div class="dish-card-body"><div class="dish-meta"><span>Main</span><span>Gluten-free</span></div><h3>Fire-Kissed Lamb Chops</h3><p>Mint chutney and charred seasonal vegetables</p><div class="dish-action"><strong>$31</strong><button class="button add-cart" type="button" data-item="Fire-Kissed Lamb Chops" data-price="31">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Mains">
+        <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Saffron garden risotto">
+        <div class="dish-card-body"><div class="dish-meta"><span>Main</span><span>Vegetarian</span></div><h3>Saffron Garden Risotto</h3><p>Spring peas, parmesan, and preserved lemon</p><div class="dish-action"><strong>$20</strong><button class="button add-cart" type="button" data-item="Saffron Garden Risotto" data-price="20">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Desserts">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Honey cardamom panna cotta">
+        <div class="dish-card-body"><div class="dish-meta"><span>Dessert</span><span>Vegetarian</span></div><h3>Honey Cardamom Panna Cotta</h3><p>Rosewater berries and pistachio praline</p><div class="dish-action"><strong>$10</strong><button class="button add-cart" type="button" data-item="Honey Cardamom Panna Cotta" data-price="10">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Starters">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Roasted beet and whipped feta salad">
+        <div class="dish-card-body"><div class="dish-meta"><span>Starter</span><span>Vegetarian</span></div><h3>Roasted Beet &amp; Whipped Feta</h3><p>Citrus, toasted walnuts, and garden herbs</p><div class="dish-action"><strong>$12</strong><button class="button add-cart" type="button" data-item="Roasted Beet &amp; Whipped Feta" data-price="12">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Starters">
+        <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Wild mushroom flatbread">
+        <div class="dish-card-body"><div class="dish-meta"><span>Starter</span><span>Vegetarian</span></div><h3>Wild Mushroom Flatbread</h3><p>Roasted mushrooms, thyme, and aged fontina</p><div class="dish-action"><strong>$14</strong><button class="button add-cart" type="button" data-item="Wild Mushroom Flatbread" data-price="14">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Mains">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Cedar-plank salmon with herbs">
+        <div class="dish-card-body"><div class="dish-meta"><span>Main</span><span>Gluten-free</span></div><h3>Cedar-Plank Salmon</h3><p>Herbed butter, charred lemon, and market greens</p><div class="dish-action"><strong>$28</strong><button class="button add-cart" type="button" data-item="Cedar-Plank Salmon" data-price="28">Add to cart</button></div></div>
+      </article>
+      <article class="dish-card menu-card" data-category="Desserts">
+        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Warm cardamom churros">
+        <div class="dish-card-body"><div class="dish-meta"><span>Dessert</span><span>Vegetarian</span></div><h3>Warm Cardamom Churros</h3><p>Cinnamon sugar and dark chocolate dipping sauce</p><div class="dish-action"><strong>$9</strong><button class="button add-cart" type="button" data-item="Warm Cardamom Churros" data-price="9">Add to cart</button></div></div>
+      </article>
+    </div>
+
+    <div class="empty-state" id="empty-state" hidden>
+      <div class="empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M3 11h18M5 11l1 8h12l1-8M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+      </div>
+      <h2>No dishes match this category</h2>
+      <p>Try All or choose another category.</p>
+      <button class="button button-secondary" type="button" id="clear-filter">Clear filters</button>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>Prices exclude tax · Ask your server about allergens</p></div></footer>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-dialog-title">
+    <div class="cart-dialog-header">
+      <div><p class="eyebrow">Your order</p><h2 id="cart-dialog-title">View cart</h2></div>
+      <button class="cart-close" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty">Your cart is empty.</div>
+    <div class="cart-total-row"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+    <div class="cart-dialog-actions"><a class="button" id="checkout-button" href="payment.html">Proceed to payment</a></div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
